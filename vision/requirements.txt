@@ -1,0 +1,9 @@
+# ③ vision 담당 패키지 (CLAUDE.md 9절: 새 패키지는 버전과 함께 기록)
+# 루트 requirements.txt에 합칠 때는 ① 담당과 상의할 것
+opencv-python==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0       # 화면에 한글 글자 표시 (cv2.putText는 한글 불가)
+pygrabber==0.2       # 카메라 이름(LRCP V720P) → OpenCV 번호 찾기 (comtypes 1.5.0 함께 설치됨)
+# 학습(train.py)
+ultralytics==8.4.225  # YOLOv8 학습, matplotlib 함께 설치됨
+torch==2.15.0+cu134   # GPU(CUDA)용 빌드. pip install torch --index-url https://download.pytorch.org/whl/cu134
